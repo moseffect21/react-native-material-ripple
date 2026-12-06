@@ -16,7 +16,7 @@
   },
 
   "peerDependencies": {
-    "react": "*",
+    "react": "*"
   },
 
   "devDependencies": {
